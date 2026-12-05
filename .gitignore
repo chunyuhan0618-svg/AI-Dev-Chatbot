@@ -1,0 +1,18 @@
+# 运行数据（知识库在 kb/，会被提交；data/ 只放本机配置与上传原件）
+data/
+
+# 环境变量与密钥
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.spec
+
+# 系统
+.DS_Store
+Thumbs.db
